@@ -1,0 +1,3 @@
+The ACLGuard animation uses a modified SOMA-X mesh by NVIDIA, retargeted to an anonymized single-leg landing with synchronized plate data. License in SOMA-LICENSE.txt. The arrow and graph show the vertical force. The arc illustrates the contribution of this force, not a full knee moment prediction.
+
+KneeGuard and EasySpiro use schematic signal illustrations. RTSense uses a procedural 3D joint and fabric surface.
